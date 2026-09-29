@@ -1,0 +1,1 @@
+**BamToCov** - 📦 [Github repo](https://github.com/telatin/bamtocov) and 📖  [Documentation](https://telatin.github.io/bamtocov)
